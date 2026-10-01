@@ -1,0 +1,9 @@
+* TODO CV
+
+** DONE In the opening replace HCI with "Human Computer Interaction and Media Theory".
+CLOSED: [2026-08-23 Sun 01:10]
+
+** Publications: Select 5 we will elaborate in list of publication
+
+
+* TODO Cover

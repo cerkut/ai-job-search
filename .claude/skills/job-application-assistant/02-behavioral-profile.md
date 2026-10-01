@@ -4,51 +4,51 @@ framework_version: 1.0.0
 
 # Behavioral Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
+<!-- Self-assessment collected via /setup Path C -->
 
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+Cumhur Erkut's self-assessment identifies him as an **autonomous, direct-communicating researcher** pattern. He thrives in interdisciplinary, independent research settings, makes decisions quickly and intuitively, and values being genuinely heard.
 
 ## Core Behavioral Drives
 
 | Drive | Level | Meaning |
 |-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+| Autonomy | High | Prefers to work independently, syncing periodically rather than in constant close collaboration |
+| Directness | High | Straight, direct communication style; values the same from others |
+| Decisiveness | High | Makes decisions quickly and intuitively rather than through prolonged deliberation |
+| Interdisciplinarity | High | Energized by crossing domain boundaries (audio, AI, embodiment, XR) |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **Autonomous research leadership:** Long track record of self-directed, cross-institutional and cross-disciplinary research (EU/COST projects, patents, industry bridging projects)
+- **Direct communication:** Straightforward, low-friction communication style
+- **Quick, intuitive decision-making:** Comfortable making calls quickly rather than over-analyzing
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- Interdisciplinary, autonomous research environments
+- Independent work punctuated by periodic sync points, not constant oversight
+- Environments with genuine academic freedom and leadership latitude
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- **Sensitivity to not being heard:** Frame as a strong preference for environments with genuine two-way dialogue and psychological safety in discussions - a plus in collaborative, respectful teams
 
 ## Mapping to Job Posting Language
 
 When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+- "research autonomy" / "academic freedom"
+- "interdisciplinary" / "cross-disciplinary"
+- "independent research leadership"
+- "shape the research direction"
 
 When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+- Heavy top-down management / rigid hierarchical reporting
+- Roles described as primarily administrative with little research content
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- Works well with light-touch management: clear goals, autonomy in execution, periodic sync
+- Friction with micromanagement or a culture where input is not genuinely considered
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** Emphasize autonomous, cross-disciplinary research leadership (COST Actions, Horizon Europe project, bridging projects) as evidence of self-directed impact
+- **CV:** Emphasize leadership of externally funded, multi-partner projects and patents as concrete markers of independent research capability
+- **Interviews:** Use the Academy Research Fellowship (SCHEMA-SID) and the COST Action Management Committee roles as STAR examples of autonomous research leadership
+- **Don't overstate:** Avoid implying formal people-management/budget-holder experience beyond project-level budgets (50-190K DKK/EUR project bridging and partner budgets) unless the role specifically requires it

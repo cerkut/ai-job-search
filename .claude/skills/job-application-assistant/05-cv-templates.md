@@ -129,12 +129,11 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Full/Chair Professor roles:**
+> Associate Professor of Multimedia and Generative AI at Aalborg University with a PhD in Acoustics and Audio Signal Processing (Helsinki University of Technology, 2002) and over two decades of interdisciplinary research leadership spanning sonic interaction design, embodied interaction, and neural audio synthesis. Leads and manages multi-partner, externally funded research (EU Horizon, COST Actions CA24122 and CA18232) and holds two patents. Combines hands-on technical depth (Python, PyTorch, TensorFlow, Edge AI) with a strong publication record and a track record of securing and delivering competitive research funding, ready to take on broader academic leadership.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Research Director / Principal Scientist roles:**
+> AI and audio research leader with a PhD in Acoustics and Audio Signal Processing and 20+ years driving interdisciplinary research at the intersection of machine learning, sonic interaction design, and embodied/XR interaction. Track record of leading externally funded, multi-institutional projects (EU Horizon, COST Actions) and translating research into patented technology. Deep technical fluency in Python, PyTorch, TensorFlow, and Edge AI deployment (NVIDIA Jetson), paired with strong academic publication output in neural audio synthesis and DDSP.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

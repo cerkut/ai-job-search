@@ -14,44 +14,51 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 ## Ready-Made STAR Examples
 
-<!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
+<!-- Populated by /setup from actual experience -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 1. Academy Research Fellowship - SCHEMA-SID (Independent research leadership)
+**S:** In 2007, competing nationally for one of Finland's most selective postdoctoral fellowships (10-15% acceptance rate), intended to prepare researchers for independent leadership.
+**T:** Design and lead an independent, multi-year research program in Sonic Interaction Design (project SCHEMA-SID, #120583) with minimal oversight.
+**A:** Secured the 5-year Academy of Finland fellowship (95% research, 5% teaching), defined the research agenda, and built the SCHEMA-SID project largely independently.
+**R:** Delivered a sustained, internationally recognized research program that established sonic interaction design as a core research direction, directly leading to further senior academic appointments.
+**Use for:** "Tell me about a time you led an independent research program", "How do you set your own research agenda?"
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 2. COST Actions CA24122 / CA18232 (Multi-institutional project leadership)
+**S:** Aalborg University needed Danish representation and research contribution in two large, multi-country EU COST Actions spanning combinatorics, stochastics, and nonlinear dynamic networks.
+**T:** Serve as the Danish Management Committee Member, representing and coordinating Denmark's contribution across a multi-year, multi-institution consortium.
+**A:** Managed committee-level participation for CA18232 (2019-2024) and CA24122 (2025-2029), coordinating with international partners and steering the Danish research contribution.
+**R:** Sustained Danish involvement across two consecutive multi-year EU research networks, building an international collaboration track record spanning nearly a decade.
+**Use for:** "Describe a time you managed a multi-partner project", "How do you handle international collaboration?"
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 3. ImprovAIze Bridging Project (Interdisciplinary team leadership)
+**S:** AAU's "AI for the People" call sought applied AI projects bridging disciplines - in this case, performance, robotics, and audio.
+**T:** Co-lead an interdisciplinary project with colleagues from RELATE (Elizabeth Jochum), the Augmented Performance Lab (Dan Overholt, Sofia Dahl, George Palamas), and the Department of Materials and Production (Shaoping Bai).
+**A:** Designed and executed a cross-disciplinary AI/robotics/performance research project on a 50 KDKK budget.
+**R:** A funded, cross-departmental project delivered on a small budget across robotics, performance and audio.
+**Use for:** "Tell me about an interdisciplinary collaboration", "Describe a project delivered across departments"
+
+### 4. Neural Audio Synthesis / DDSP research line (Sustained technical research output)
+**S:** Real-time timbre transfer and neural audio synthesis was an emerging, fast-moving research area with limited prior tooling.
+**T:** Build and sustain a multi-year research line producing peer-reviewed contributions from early DDSP experiments (2020-2021) through to a comprehensive scope review (2026).
+**A:** Directed a sequence of studies - "Real-Time Timbre Transfer and Sound Synthesis Using DDSP" (SMC 2021), "RAVE for Speech" (DAFx24), "Pruning Deep Neural Network Models of Guitar Distortion Effects" (2023) - through to "Neural Audio Synthesis for Sound Effects: A Scope Review" (IEEE TASLP, 2026).
+**R:** Built a coherent, internationally visible publication record in neural audio synthesis spanning six years, culminating in a top-tier IEEE journal scope review.
+**Use for:** "Describe a sustained research program", "How do you stay current in a fast-moving technical field?"
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 
 ## Common Tough Questions
 
 ### "Why did you leave [previous company]?"
-> [PREPARE YOUR ANSWER - be honest, forward-looking, no negativity about former employer]
+> Not currently seeking to leave Aalborg University out of dissatisfaction - the motivation is growth: taking on a Full/Chair Professor role with a bigger research agenda and greater academic leadership autonomy than the current Associate Professor role allows.
 
 ### "You don't have [specific skill/experience]."
-> [PREPARE YOUR ANSWER - acknowledge the gap, bridge to adjacent experience, show willingness to learn]
+> Acknowledge the specific gap honestly, then bridge to the closest adjacent experience (e.g. formal large-team people-management vs. project-level leadership of EU/COST consortia), and note the fast ramp-up given the research leadership track record already in place.
 
 ### "Where do you see yourself in 5 years?"
-> [PREPARE YOUR ANSWER - show ambition aligned with the role's growth path]
+> Leading a research group or department as a Full/Chair Professor, driving a bigger interdisciplinary research agenda in AI, audio, and embodied interaction, with an established track record of funded projects and PhD supervision under that leadership.
 
 ### "What's your biggest weakness?"
-> [PREPARE YOUR ANSWER - genuine weakness with concrete mitigation strategy]
+> Can be affected by not feeling heard in discussions - mitigated by seeking out environments (and explicitly agreeing communication norms) with genuine two-way dialogue, and by directly naming the issue early rather than letting it fester.
 
 ### "Why this company specifically?"
 > Customize per company. Must reference: specific projects, company values, market position, or team structure. Never give a generic answer.

@@ -12,14 +12,13 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by `linkedin-search` CLI
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Primary (your market's job boards):
+- **jobindex.dk, jobnet.dk, jobbank.dk, jobdanmark.dk** - Danish job boards, covered by the enabled `jobindex-search`, `jobnet-search`, `jobbank-search`, `jobdanmark-search` CLIs
+- **linkedin.com/jobs** - LinkedIn job listings (filter: Denmark / Nordics); also covered by `linkedin-search` CLI
+- **freehire-search** - country-agnostic CLI, also enabled
 
 Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+- Direct Google searches with `site:` filters for known target companies (e.g. Aalborg University, KTH, Chalmers, Aalto University)
 
 ## Query Categories
 
@@ -27,54 +26,57 @@ Queries are grouped by priority. Write **each category in every language from yo
 
 **Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Full/Chair Professor & Academic Research Leadership
 
-These match your strongest and most desired career direction.
-
-```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
-```
-
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
-
-These match your domain expertise.
+These match the strongest and most desired career direction: leading research groups, teaching and supervision.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:jobindex.dk "Full Professor" "Computer Science" Denmark
+site:jobindex.dk "Chair Professor" Denmark
+site:jobindex.dk "Research Director" AI Denmark
+site:linkedin.com/jobs "Full Professor" "Computer Science" Denmark
+site:linkedin.com/jobs "Chair Professor" Nordics
+site:linkedin.com/jobs "Research Director" "AI Engineering" Nordics
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 2: Domain Expertise (AI Engineering, Sonic/Embodied Interaction)
 
-Adjacent roles you could pivot into.
-
-```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
-```
-
-### Priority 4: Broader Technical / Consulting
-
-Wider net for general technical roles.
+These match domain expertise.
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:jobindex.dk "AI Engineering" professor OR "research director" Denmark
+site:jobindex.dk "Sonic Interaction Design" OR "Embodied Interaction" Denmark
+site:linkedin.com/jobs "AI Engineering" "Research Director" Nordics
+site:linkedin.com/jobs "machine learning" professor Nordics
+```
+
+### Priority 3: Adjacent Leadership Roles
+
+Adjacent roles that could be pivoted into.
+
+```
+site:jobindex.dk "Institute Director" OR "Center Director" AI Denmark
+site:linkedin.com/jobs "Principal Scientist" "machine learning" Nordics
+site:linkedin.com/jobs "Head of Research" AI Nordics
+```
+
+### Priority 4: Broader Academic / Applied AI
+
+Wider net for research-adjacent roles.
+
+```
+site:jobindex.dk professor "machine learning" OR "audio signal processing" Denmark
+site:linkedin.com/jobs "Associate Professor" "Computer Science" Nordics
+site:linkedin.com/jobs "AI Engineering" Nordics
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+When evaluating results, verify the job location is within reasonable commute/relocation distance. Define acceptable areas:
+- Copenhagen and surrounding areas (ideal)
+- Rest of Denmark (acceptable)
+- Other Nordic countries: Sweden, Norway, Finland (borderline - open to relocation)
+- Elsewhere (too far, unless an exceptional opportunity)
 
 ## Language Filter
 
