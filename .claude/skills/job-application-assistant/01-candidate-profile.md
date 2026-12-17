@@ -1,5 +1,5 @@
 ---
-framework_version: 1.1.1
+framework_version: 1.2.0
 ---
 
 # Candidate Profile
@@ -15,6 +15,14 @@ framework_version: 1.1.1
 - **ORCID:** https://orcid.org/0000-0003-0750-1919
 - **Status:** Employed (Associate Professor, Aalborg University)
 - **Constraints:** Open to relocation
+
+### Work authorization
+<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
+"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
+Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
+for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
+Gate in 04-job-evaluation.md; /setup asks. -->
+- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
 
 ### Languages
 <!-- Every language you can work in professionally, with your honest level. Used by the
