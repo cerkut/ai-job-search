@@ -44,7 +44,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
 for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
 Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** Denmark: Nordic citizen, no sponsorship needed; Finland: citizen, no sponsorship needed
 
 ### Education
 <!-- List your degrees, most recent first -->
